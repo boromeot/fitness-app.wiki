@@ -4,5 +4,8 @@
 # User Dashboard
 ![](https://i.imgur.com/89UTdu3.png)
 
+# Routine Templates
+![](https://i.imgur.com/w3e2egj.png)
+
 # Login / Sign up page
 
