@@ -1,4 +1,4 @@
-# Homepage
+# Landing Page
 
 # User Dashboard
 
