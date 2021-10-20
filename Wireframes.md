@@ -5,7 +5,7 @@
 ![](https://i.imgur.com/89UTdu3.png)
 
 # Routine Templates
-![](https://i.imgur.com/N1bmB65.png)
+![](https://i.imgur.com/5IsB3kq.png)
 
 # Exercises
 ![](https://i.imgur.com/CphdLBy.png)
